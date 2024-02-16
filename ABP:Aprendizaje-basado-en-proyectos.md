@@ -1,4 +1,4 @@
-### Fase #1:
+ Fase #1:
 
 Mi equipo de trabajo:
 
