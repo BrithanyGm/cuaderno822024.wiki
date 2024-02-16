@@ -1,4 +1,4 @@
-
+![Libro personal del plan lector](https://images.cdn2.buscalibre.com/fit-in/360x360/ac/9b/ac9b44fe286ca7b220ebd2a5a9b5686b.jpg)
 
 
 **¿Quien se ha llevado mi queso?**
