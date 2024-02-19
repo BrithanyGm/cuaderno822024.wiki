@@ -12,8 +12,9 @@ nuevo queso .
 **12/02/24**
 
 cuando dejas atrás el miedo
-te sientes libre.
+te siente libre
 
-19/02/24
+  19/02/2024
+
 Es mas seguro buscar en el laberinto que 
 quedarse de brazos cruzados sin queso 
