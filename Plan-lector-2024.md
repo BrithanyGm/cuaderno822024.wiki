@@ -13,3 +13,7 @@ nuevo queso .
 
 cuando dejas atrás el miedo
 te sientes libre.
+
+19/02/24
+Es mas seguro buscar en el laberinto que 
+quedarse de brazos cruzados sin queso 
