@@ -1,16 +1,13 @@
 ### INTEGRANTES
+Saray González
 
-Brithany gonzalez
+Brithany González
 
 LAURA DAVID
 
 ### PROPUESTA #1:
 
-La contaminación del agua y el aire
-
-### PROPUESTA #2
-
-puentes rotos
+La contaminación del agua
 
 ### sociales:
 
